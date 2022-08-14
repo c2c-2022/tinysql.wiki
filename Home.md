@@ -15,10 +15,13 @@ Feel free to edit this wiki, just click the "edit" button and go to town.
 
 ## Features to add
 
-- Add a column name to the output (medium)
+- Add a column name to the output (medium).  Main insight: the cursor will have an attribute `description`, which is a list of tuples.  The first item in each tuple is a column name.  The others would be information about about data type, size, precision, nullability  in a traditional database
 - Have the output print like (easy)
 - Move the functionality in `commits_demo.str_to_table` into the TableMaker class
+- write a function that can populate tables by reading files in the "scenarios" folder (medium)
 
 ## SQL Exercises
-forthcoming
-
+Problems I am adding problems in the "scenarios" folders
+Video:  [how to use the scenario folder -- placeholder ]
+### agency-1.tables
+### office-contact.tables
