@@ -1,6 +1,6 @@
 # TinySql wiki
 
-[download the code -- https](https://github.com/c2c-2022/tinysql.git)
+[download the code -- https](https://github.com/c2c-2022/tinysql.git)  
 [download the code -- ssh](git@github.com:c2c-2022/tinysql.git)
 
 ## Overview
