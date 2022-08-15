@@ -21,6 +21,9 @@ Feel free to edit this wiki, just click the "edit" button and go to town.
 - Change the `TableLoader.__init__` method to detect if it has received a string or a list of lists, and, if it is a string, convert it to a list of lists using the `str_to_table` logic
 - write a function that can populate tables by reading files in the "scenarios" folder (medium)
 
+## SQL Patterns
+[Deduping](sql_deduping)
+
 ## SQL Exercises
 Problems I am adding problems in the "scenarios" folders
 Video:  [how to use the scenario folder -- placeholder ]
