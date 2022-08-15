@@ -15,11 +15,14 @@ Feel free to edit this wiki, just click the "edit" button and go to town.
 
 ## Features to add
 
-- Add a column name to the output (medium).  Main insight: the cursor will have an attribute `description`, which is a list of tuples.  The first item in each tuple is a column name.  The others would be information about about data type, size, precision, nullability  in a traditional database
+- Add a column name to the output (medium).  Main insight: the cursor will have an attribute `description`, which is a list of tuples.  The first item in each tuple is a column name.  The others would be information about data type, size, precision, nullability in a traditional database
 - Add an option to return results of a sql query as a pipe-separated string (medium/easy)
 - Move the functionality in `commits_demo.str_to_table` into the TableMaker class (easy)
 - Change the `TableLoader.__init__` method to detect if it has received a string or a list of lists, and, if it is a string, convert it to a list of lists using the `str_to_table` logic
 - write a function that can populate tables by reading files in the "scenarios" folder (medium)
+- change it so that the user can pass in a text file with no header - make an option to auto-generate headers
+- change it so that it can take user-defined function that generates headers based on the content of the data (e.g. maybe detects dates, or ints, or the count of distinct values, and names the column accordingly) (advanced)
+- change it so that it can take a list of python iterables
 
 ## SQL Patterns
 [Deduping](sql_deduping)
